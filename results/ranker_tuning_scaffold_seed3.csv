@@ -1,0 +1,9 @@
+model,learning_rate,max_leaf_nodes,val_top1,seconds
+R_chem,0.05,15,0.703,64
+R_chem,0.05,31,0.725,60
+R_chem,0.1,15,0.6458,16
+R_chem,0.1,31,0.6707,16
+R_full,0.05,15,0.7436,70
+R_full,0.05,31,0.748,79
+R_full,0.1,15,0.7173,23
+R_full,0.1,31,0.6816,24

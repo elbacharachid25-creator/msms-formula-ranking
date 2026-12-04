@@ -1,0 +1,26 @@
+{
+  "split": "molecule",
+  "seed": 42,
+  "best_params": {
+    "A_mass_only": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "B_mass_MSMS": {
+      "max_features": 0.1,
+      "min_samples_leaf": 1
+    }
+  },
+  "gain_B_minus_A_CI95": [
+    -0.3388,
+    -0.2085
+  ],
+  "p_value": 0.0005,
+  "n_train": 19283,
+  "n_val": 3734,
+  "n_test": 4042,
+  "sklearn": "1.6.1",
+  "rdkit": "2026.09.2",
+  "numpy": "2.4.6",
+  "source": "MoNA MassBank library, downloaded 2026-11-24"
+}

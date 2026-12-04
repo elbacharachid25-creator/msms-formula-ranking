@@ -1,0 +1,13 @@
+,,top1,top1,top5,top5,top1_new_formula,top1_new_formula
+,,mean,std,mean,std,mean,std
+split,method,,,,,,
+molecule,R_chem,0.7004,0.0368,0.8831,0.0295,0.5837,0.0468
+molecule,R_full,0.7452,0.0303,0.8968,0.0283,0.6402,0.0414
+molecule,R_no_losses,0.748,0.0294,0.8946,0.0225,0.6431,0.0364
+molecule,R_no_presence,0.7103,0.036,0.8867,0.031,0.5937,0.0438
+molecule,ppm_only,0.225,0.0252,0.4703,0.0374,0.187,0.0323
+scaffold,R_chem,0.7002,0.0175,0.8888,0.0204,0.6179,0.0163
+scaffold,R_full,0.7472,0.0126,0.9111,0.0124,0.6753,0.0123
+scaffold,R_no_losses,0.7423,0.0139,0.9096,0.0139,0.667,0.0144
+scaffold,R_no_presence,0.7121,0.0179,0.8994,0.0256,0.6339,0.0203
+scaffold,ppm_only,0.2083,0.009,0.4524,0.0143,0.1863,0.0236

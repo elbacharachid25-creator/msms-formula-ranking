@@ -1,0 +1,9 @@
+model,max_features,min_samples_leaf,val_exact_acc,seconds
+A_mass_only,sqrt,1,0.2761,13
+A_mass_only,sqrt,3,0.2151,7
+A_mass_only,0.1,1,0.2761,6
+A_mass_only,0.1,3,0.2151,5
+B_mass_MSMS,sqrt,1,0.03,79
+B_mass_MSMS,sqrt,3,0.0088,69
+B_mass_MSMS,0.1,1,0.0648,146
+B_mass_MSMS,0.1,3,0.041,136

@@ -1,0 +1,53 @@
+{
+  "noise_ppm": 3.0,
+  "tol_ppm": 10.0,
+  "top_k": 1000,
+  "bounds": {
+    "C": 52,
+    "H": 82,
+    "N": 10,
+    "O": 20,
+    "S": 3,
+    "P": 3,
+    "F": 6,
+    "Cl": 6,
+    "Br": 2,
+    "I": 3
+  },
+  "ranker_params": {
+    "R_chem": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "R_full": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    }
+  },
+  "coverage_all": 0.9888979149742757,
+  "coverage_topk": 0.9675060926076361,
+  "median_candidates": 39.0,
+  "paired_tests": {
+    "R_full - ppm_only": {
+      "top1_gain_CI95": [
+        0.4983,
+        0.5949
+      ],
+      "p": 0.0005
+    },
+    "R_full - R_chem": {
+      "top1_gain_CI95": [
+        0.0057,
+        0.0527
+      ],
+      "p": 0.02
+    },
+    "R_chem - ppm_only": {
+      "top1_gain_CI95": [
+        0.4641,
+        0.5709
+      ],
+      "p": 0.0005
+    }
+  }
+}
