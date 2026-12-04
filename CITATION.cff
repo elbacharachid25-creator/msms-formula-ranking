@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "Molecular formula annotation of tandem mass spectra by chemically constrained candidate ranking"
+authors:
+  - family-names: El-Bacha
+    given-names: Rachid
+    affiliation: "Sultan Moulay Slimane University, Beni Mellal, Morocco"
+  - family-names: Talbi
+    given-names: Soumaya
+    affiliation: "Sultan Moulay Slimane University, Beni Mellal, Morocco"
+  - family-names: Hafid
+    given-names: Abderrafia
+    affiliation: "Sultan Moulay Slimane University, Beni Mellal, Morocco"
+  - family-names: Rabi
+    given-names: Souad
+    affiliation: "Sultan Moulay Slimane University, Beni Mellal, Morocco"
+version: 1.1.0
+date-released: 2026-12-04
+license: MIT
