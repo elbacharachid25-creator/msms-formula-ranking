@@ -1,9 +1,0 @@
-model,learning_rate,max_leaf_nodes,val_top1,num_leaves
-R_full,0.05,15.0,0.751,
-R_full,0.05,31.0,0.7817,
-R_v2,0.05,15.0,0.7924,
-R_v2,0.05,31.0,0.8026,
-R_v2_rank,0.05,,0.8636,15.0
-R_v2_rank,0.05,,0.8669,31.0
-R_full_rank,0.05,,0.8203,15.0
-R_full_rank,0.05,,0.8227,31.0
