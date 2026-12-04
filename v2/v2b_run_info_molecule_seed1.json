@@ -1,0 +1,65 @@
+{
+  "tag": "molecule_seed1",
+  "top_k": 1000,
+  "topn_peaks": 15,
+  "frag_tol_ppm": 10.0,
+  "params": {
+    "R_full": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "R_v2": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "R_v2_rank": {
+      "learning_rate": 0.05,
+      "num_leaves": 31
+    },
+    "R_full_rank": {
+      "learning_rate": 0.05,
+      "num_leaves": 31
+    },
+    "R_v2_noSub": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    }
+  },
+  "paired_tests": {
+    "R_v2_noSub - R_full": {
+      "top1_gain_CI95": [
+        -0.0049,
+        0.0244
+      ],
+      "p": 0.222
+    },
+    "R_v2 - R_full": {
+      "top1_gain_CI95": [
+        0.0095,
+        0.038
+      ],
+      "p": 0.0005
+    },
+    "R_full_rank - R_full": {
+      "top1_gain_CI95": [
+        0.0276,
+        0.0555
+      ],
+      "p": 0.0005
+    },
+    "R_v2_rank - R_full": {
+      "top1_gain_CI95": [
+        0.0539,
+        0.09
+      ],
+      "p": 0.0005
+    },
+    "R_v2_rank - R_full_rank": {
+      "top1_gain_CI95": [
+        0.0168,
+        0.0463
+      ],
+      "p": 0.0005
+    }
+  }
+}

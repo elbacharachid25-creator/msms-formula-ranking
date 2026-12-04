@@ -1,0 +1,65 @@
+{
+  "tag": "scaffold_seed3",
+  "top_k": 1000,
+  "topn_peaks": 15,
+  "frag_tol_ppm": 10.0,
+  "params": {
+    "R_full": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "R_v2": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "R_v2_rank": {
+      "learning_rate": 0.05,
+      "num_leaves": 31
+    },
+    "R_full_rank": {
+      "learning_rate": 0.05,
+      "num_leaves": 31
+    },
+    "R_v2_noSub": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    }
+  },
+  "paired_tests": {
+    "R_v2_noSub - R_full": {
+      "top1_gain_CI95": [
+        -0.0057,
+        0.0242
+      ],
+      "p": 0.242
+    },
+    "R_v2 - R_full": {
+      "top1_gain_CI95": [
+        0.0118,
+        0.0443
+      ],
+      "p": 0.001
+    },
+    "R_full_rank - R_full": {
+      "top1_gain_CI95": [
+        0.0255,
+        0.0624
+      ],
+      "p": 0.0005
+    },
+    "R_v2_rank - R_full": {
+      "top1_gain_CI95": [
+        0.0657,
+        0.1176
+      ],
+      "p": 0.0005
+    },
+    "R_v2_rank - R_full_rank": {
+      "top1_gain_CI95": [
+        0.0252,
+        0.0694
+      ],
+      "p": 0.0005
+    }
+  }
+}
